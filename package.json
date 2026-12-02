@@ -1,0 +1,7 @@
+{
+  "name": "borolgs.github.io",
+  "private": true,
+  "scripts": {
+    "dev": "bun -e 'const server = Bun.serve({ hostname: \"127.0.0.1\", port: Number(Bun.env.PORT ?? 3000), routes: { \"/*\": { dir: \"./public\" } } }); console.log(\"Serving on \" + server.url);'"
+  }
+}
